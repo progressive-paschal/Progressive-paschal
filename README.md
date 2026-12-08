@@ -1,34 +1,33 @@
 # Ogbu Paschal
-### Python Developer | Machine Learning & Data Applications
 
-Hello, I’m Ogbu Paschal, a Python developer building practical applications with machine learning and data analysis. I enjoy taking a problem from raw data to a working solution: preparing the data, developing a model, and presenting its results in an interactive app.
+### AI & Machine Learning Specialist | Python
 
-I’m currently growing my portfolio through hands-on projects and sharing what I build here. Take a look at the projects below, and feel free to explore the code.
+Hello, I’m Ogbu Paschal. I specialize in artificial intelligence and machine learning, using Python to explore data, develop predictive models, and build practical applications. I’m passionate about applying these technologies to real-world problems and continuously improving through hands-on projects.
 
 ## Featured Projects
 
 ### 📩 SMS Spam Detector
-An interactive Streamlit application that classifies text messages as spam or not spam. It uses a scikit-learn pipeline combining TF-IDF feature extraction with Logistic Regression.
+An interactive Streamlit application that classifies text messages as spam or not spam using a scikit-learn pipeline with TF-IDF and Logistic Regression.
 
-**Tech:** Python · scikit-learn · TF-IDF · Logistic Regression · Streamlit
+**Technologies:** Python · scikit-learn · TF-IDF · Logistic Regression · Streamlit
 
 [Explore the project →](https://github.com/progressive-paschal/SMS_Spam_Detector)
 
 ### 📊 Customer Churn Prediction
-A machine learning project focused on analyzing customer data and predicting churn.
+A machine learning project focused on using customer data to predict churn.
 
-**Tech:** Python · Machine Learning
+**Technologies:** Python · Machine Learning
 
 [Explore the project →](https://github.com/progressive-paschal/Customer-Churn-Prediction)
 
-## Technical Skills
+## Skills & Tools
 
+- **AI & Machine Learning:** scikit-learn, classification, predictive modeling
 - **Programming:** Python
-- **Machine Learning:** scikit-learn, feature extraction, classification
 - **Data Analysis:** pandas, NumPy
-- **App Development:** Streamlit
+- **Application Development:** Streamlit
 - **Tools:** Git, GitHub
 
 ## Let’s Connect
 
-Interested in my work or have an idea to discuss? Explore my repositories or connect with me on [GitHub](https://github.com/progressive-paschal).
+Interested in AI and machine learning? Explore my repositories, share feedback, or connect with me on [GitHub](https://github.com/progressive-paschal).
