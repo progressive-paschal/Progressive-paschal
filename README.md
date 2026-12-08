@@ -1,7 +1,9 @@
 # Ogbu Paschal
-### Python • Machine Learning • Data Applications
+### Python Developer | Machine Learning & Data Applications
 
-I build Python projects that turn data and machine learning into practical, interactive tools. My work spans the full path from preparing data and developing models to presenting results in applications.
+Hello, I’m Ogbu Paschal, a Python developer building practical applications with machine learning and data analysis. I enjoy taking a problem from raw data to a working solution: preparing the data, developing a model, and presenting its results in an interactive app.
+
+I’m currently growing my portfolio through hands-on projects and sharing what I build here. Take a look at the projects below, and feel free to explore the code.
 
 ## Featured Projects
 
@@ -29,4 +31,4 @@ A machine learning project focused on analyzing customer data and predicting chu
 
 ## Let’s Connect
 
-Interested in the projects or have an idea to discuss? Explore my repositories or connect with me on [GitHub](https://github.com/progressive-paschal).
+Interested in my work or have an idea to discuss? Explore my repositories or connect with me on [GitHub](https://github.com/progressive-paschal).
